@@ -40,7 +40,7 @@ const std::string StaminaMessages::horizontalSeparator = "======================
 void
 StaminaMessages::initMessage() {
 	std::cout << horizontalSeparator << std::endl;
-	std::cout << BOLD("STAMINA -- The STochiastic Approximate Model-checker, for INfinite-state Analysis") << std::endl;
+	std::cout << BOLD("STAMINA -- The STochastic Approximate Model-checker for INfinite-state Analysis") << std::endl;
 	std::cout << horizontalSeparator << std::endl;
 	std::cout << "(C) 2023 Fluent Verification Research Group -- Licensed freely under the GPLv3 license" << std::endl;
 	std::cout << "Version: " << VERSION_MAJOR << "." << VERSION_MINOR << std::endl;
