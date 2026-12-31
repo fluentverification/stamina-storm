@@ -243,7 +243,7 @@ parse_opt(int key, char * arg, struct argp_state * state) {
 			break;
 		case 'v':
 			printf(
-				"STAMINA - STochiastic Approximate Model-checker for INfinite-state Analysis\n\tVersion %d.%d.%d\n\tBuild: %s\n"
+				"STAMINA - STochastic Approximate Model-checker for INfinite-state Analysis\n\tVersion %d.%d.%d\n\tBuild: %s\n"
 				, version::version_major
 				, version::version_minor
 				, version::version_sub_minor
